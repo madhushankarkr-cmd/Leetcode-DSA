@@ -9,11 +9,10 @@ class Solution {
                 st.push(s.charAt(i));
             }
         }
-        String result = "";
-        while(!st.isEmpty()){
-            result = st.pop() + result;
+        StringBuilder sb = new StringBuilder();
+        while (!st.isEmpty()) {
+            sb.append(st.pop());
         }
-
-        return result;
+        return sb.reverse().toString();
     }
 }
